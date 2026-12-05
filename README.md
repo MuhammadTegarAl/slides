@@ -17,3 +17,5 @@ Validation (5 December 2026): all twelve MMDP desktop renders visually inspected
 ## Updated presentation design
 
 MMDP now uses responsive semantic layouts with the same typography, scale, palette, controls and reveal motion as the PM introduction. The PM closing slide includes **Continue to MMDP**, opening MMDP slide 1. The twelve-slide content and proposal status are preserved; no MMDP notes or presenter view. See `VALIDATION.md` for the redesign checks.
+
+Favicon: original 200×200 Built by Tegar PNG, copied from the live brand site's declared icon at https://cdn.builtbytegar.com/images/27068fde189845bc011372c0cb60608c136d47c6-200x200.png. Served locally from `/assets/favicon.png` on the hub, both presentations and the root redirect.
