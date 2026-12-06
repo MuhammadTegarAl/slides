@@ -1,0 +1,8 @@
+/* Decorative pixel arcade ambience, shared by both presentations. */
+.slide{isolation:isolate}
+.slide > .deck-ambience{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none!important;user-select:none;image-rendering:pixelated;opacity:.42;contain:strict}
+.slide.light > .deck-ambience{opacity:.27}
+.slide > :not(.deck-ambience){position:relative;z-index:1}
+@media(max-width:760px){.slide > .deck-ambience{opacity:.28}.slide.light > .deck-ambience{opacity:.2}}
+@media(prefers-reduced-motion:reduce){.slide > .deck-ambience{display:none!important}}
+@media print{.slide > .deck-ambience{display:none!important}}

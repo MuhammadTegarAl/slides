@@ -47,3 +47,7 @@ Nine-slide editable HTML presentation introducing Product Management foundations
 ## Verification
 
 - Run: `<test-command>` (no automated test manifest is configured in this repository; preview locally from repository root with `python3 -m http.server 4174 --bind 127.0.0.1` and open `http://127.0.0.1:4174/pm-share/what-pm-actualy-do/`).
+
+## Shared ambience
+
+`index.html` loads `../ambience.css` and `../ambience.js`. The shared module inserts one `canvas.deck-ambience` into the active slide as a decorative, non-interactive background. It clears text, artwork and link bounds, follows slide changes and resizing, and stops for reduced motion or a hidden tab. Existing notes, fullscreen, handoff link and navigation remain unchanged.
