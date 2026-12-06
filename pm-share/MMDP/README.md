@@ -48,3 +48,5 @@ Twelve-slide editable HTML presentation deck for the MMDP journey ownership prop
 ## Shared ambience
 
 `index.html` loads `../ambience.css` and `../ambience.js`. The shared module inserts one `canvas.deck-ambience` into the active slide as a decorative, non-interactive background. It clears text, table, artwork and link bounds, follows slide changes and resizing, and stops for reduced motion or a hidden tab. No presenter notes or game controls are introduced.
+
+Ambient animation is currently disabled at Tegar’s request (6 December 2026). Both deck entry points omit the shared ambience stylesheet and script; the implementation is retained for possible future revision.

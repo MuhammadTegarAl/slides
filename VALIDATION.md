@@ -13,3 +13,7 @@
 Adapted the live Built by Tegar hero's ambient pixel-arcade direction with no game controls. Both decks use a shared, decorative canvas behind content. Content and artwork rectangles plus margins are cleared from every frame; it never receives pointer or keyboard input. Reduced motion disables the canvas and stops animation, as does a hidden browser tab. One canvas follows the active slide; drawing is capped at 24 FPS and 1.5× pixel density. Original reference inspected from the live hero HTML, CSS and HeroArcade script on 6 December.
 
 Checked all 21 slides at desktop 1440×960 and mobile 390×844: 42 combinations. Pixel-level checks find zero animation pixels under text, imagery, tables or links; no horizontal overflow and no desktop vertical overflow. Motion advances between frames, reduced-motion frames stop, and navigation, fullscreen, PM notes and the MMDP handoff still pass. Temporary evidence is under ignored `.qa/`.
+
+## Ambience disabled — 6 December 2026
+
+Removed the shared ambience CSS/JS imports from both decks at Tegar’s request. Confirmed neither HTML entry point loads ambience and retained the 9/12 slide counts and existing presentation scripts. Source files remain available but inactive.
